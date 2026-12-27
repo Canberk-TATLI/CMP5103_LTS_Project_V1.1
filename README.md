@@ -92,4 +92,4 @@ Percentage of 150 unseen test instances (scrambled 22 steps from the goal) solve
 
 ## License & Academic Integrity
 
-This repository is submitted as part of the CMP5103 Individual Reproducibility Project. See the accompanying PDF report for the full methodology explanation, implementation details, and APA 7 AI use declaration.
+This repository is submitted as part of the CMP5103 Individual Reproducibility Project. See the accompanying PDF report for the full methodology explanation, implementation details.
